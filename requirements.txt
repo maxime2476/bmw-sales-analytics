@@ -7,7 +7,7 @@
 pandas>=3.0.3,<4.0
 numpy>=2.4.6,<3.0
 pyarrow>=24.0.0            # columnar IO for processed parquet
-duckdb>=1.5.3             # in-process SQL analytics over the raw CSV
+duckdb>=1.5.4             # in-process SQL analytics over the raw CSV
 
 # --- Econometrics / stats ---
 statsmodels>=0.14.6,<1.0
@@ -33,6 +33,6 @@ plotly>=6.8.0
 # --- Config / utils ---
 tabulate>=0.10.0            # pandas .to_markdown() backend (report generators)
 pydantic>=2.13.4
-pydantic-settings>=2.14.1
+pydantic-settings>=2.14.2
 python-dotenv>=1.2.2
 joblib>=1.5.3

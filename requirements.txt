@@ -4,19 +4,19 @@
 # ============================================================================
 
 # --- Data stack ---
-pandas>=3.0.3,<4.0
+pandas>=3.0.5,<4.0
 numpy>=2.4.6,<3.0
-pyarrow>=24.0.0            # columnar IO for processed parquet
-duckdb>=1.5.3             # in-process SQL analytics over the raw CSV
+pyarrow>=25.0.1            # columnar IO for processed parquet
+duckdb>=1.5.5             # in-process SQL analytics over the raw CSV
 
 # --- Econometrics / stats ---
-statsmodels>=0.14.6,<1.0
+statsmodels>=0.15.0,<1.0
 scipy>=1.17.1
 
 # --- Machine Learning ---
 scikit-learn>=1.9.0,<2.0
 xgboost>=3.2.0
-lightgbm>=4.6.0
+lightgbm>=4.7.0
 catboost>=1.2.10
 
 # --- Explainability ---
@@ -27,12 +27,12 @@ requests>=2.34.2
 tenacity>=9.1.4           # retry / circuit-breaker primitives
 
 # --- UI ---
-streamlit>=1.58.0
-plotly>=6.8.0
+streamlit>=1.62.0
+plotly>=7.0.0
 
 # --- Config / utils ---
 tabulate>=0.10.0            # pandas .to_markdown() backend (report generators)
-pydantic>=2.13.4
-pydantic-settings>=2.14.1
-python-dotenv>=1.2.2
+pydantic>=2.13.5
+pydantic-settings>=2.15.0
+python-dotenv>=1.2.3
 joblib>=1.5.3
